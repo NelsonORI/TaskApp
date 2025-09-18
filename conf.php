@@ -1,15 +1,15 @@
 <?php
-// Site configuration
-$conf['site_name'] = "BBIT DevOps";
-$conf['site_email'] = "info@bbit.edu";
-$conf['site_url'] = "http://localhost/dol";
+$conf['site_name'] = "Tickyfii";
+$conf['site_email'] = "info@tickyfii.com";
+$conf['site_url'] = "http://localhost:8000/TaskApp";
 
 // Site language
 $conf['language'] = "en";
 
-// Database constants
-$conf['db_type'] = "pdo";
+// Database constants for PostgreSQL
+$conf['db_type'] = "pgsql";         // Set this to pgsql
 $conf['db_host'] = "localhost";
-$conf['db_user'] = "root";
-$conf['db_pass'] = "";
-$conf['db_name'] = "dol";
+$conf['db_user'] = "postgres";      // Use your PostgreSQL username
+$conf['db_pass'] = "postgres";      // Use your PostgreSQL password
+$conf['db_name'] = "php";           // Use the PostgreSQL database name
+$conf['db_port'] = "5432";          // Use the default PostgreSQL port
